@@ -1,7 +1,7 @@
 # Copyright (c) 2023, NVIDIA CORPORATION.  All rights reserved.
 
 [build-system]
-requires = ["setuptools<80.0.0", "pybind11", "packaging>=24.2"]
+requires = ["setuptools<85.0.0", "pybind11", "packaging>=24.2"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
@@ -132,7 +132,7 @@ docs = [
     "nvidia-sphinx-theme", # Our NVIDIA theme
 ]
 build = [
-    "setuptools<80.0.0",
+    "setuptools<85.0.0",
     "packaging>=24.2",
     "hatchling",
     "pybind11",
@@ -142,7 +142,7 @@ build = [
 ]
 linting = [
     "ruff~=0.9.0",
-    "black==24.4.2",
+    "black==26.5.1",
     "isort==5.13.2",
     "flake8==7.1.0",
     "pylint==3.2.6",
